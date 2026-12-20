@@ -1,0 +1,3 @@
+
+*/5 * * * * /home/excalbur/kulup-sunucu/duyuru.sh
+-rwxr-xr-x 1 excalbur excalbur 472 Dec 20 20:47 duyuru.sh
