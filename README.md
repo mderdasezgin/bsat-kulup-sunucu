@@ -1,6 +1,3 @@
-m
-
-
 # Bilişim Kulübü duyuruları
 
 Muhammed Derda Sezgin · Port 8372
@@ -12,5 +9,5 @@ Muhammed Derda Sezgin · Port 8372
 5. ss ile portun açık olup olmadığına, curl ile sayfanın yanıtına bakılıyor.
 6. Servisin ne zaman başladığını ve sayfaya gelen istekleri iki ayrı günlükte görebiliyorum.
 7. Tarihli yedek ev dizinindeki yedek klasöründe. tar -tzf ile arşivi açmadan dosyaları görebiliyorum.
-8. Komutların çıktıları kanitlar klasöründe, sayfayı üreten betik ve duyurular ana dizinde.GitHub'da açtığım depoyu SSH ile Ubuntu'ya indirdim ve kanitlar klasörünü oluşturdum.
+8. Komutların çıktıları kanitlar klasöründe, sayfayı üreten betik ve duyurular ana dizinde.
 Kurulum ve kanıt toplama adımlarını otomatikleştiren yardımcıyı, duyuru betiğini ve README taslağını hazırlarken ChatGPT’den destek aldım.
